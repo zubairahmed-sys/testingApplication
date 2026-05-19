@@ -1,0 +1,1 @@
+<svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 9V5.25A2.25 2.25 0 0013.5 3h-6a2.25 2.25 0 00-2.25 2.25v3.75M15.75 9L12 12.75m3.75-3.75L12 12.75m0 0l-3.75 3.75M12 12.75v8.25"/></svg>
